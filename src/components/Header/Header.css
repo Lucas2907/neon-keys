@@ -1,0 +1,15 @@
+.header {
+  display: flex;
+}
+
+.header__top {
+  display: flex;
+}
+
+.header__business-image {
+  height: 1.3rem;
+}
+
+.header__business-text {
+  color: aliceblue;
+}
