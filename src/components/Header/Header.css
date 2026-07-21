@@ -1,15 +1,75 @@
 .header {
+  width: 90%;
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .header__top {
+  width: 100%;
   display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0 0;
 }
 
 .header__business-image {
-  height: 1.3rem;
+  height: 2rem;
 }
 
 .header__business-text {
   color: aliceblue;
+
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
+
+.header__section {
+  font-family: "Inter", sans-serif;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.header__logo {
+  width: 12rem;
+  max-height: 2rem;
+}
+
+.header__menu {
+  display: flex;
+  gap: 3.12rem;
+}
+
+.header__item {
+  font-size: 1rem;
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.header__button {
+  display: flex;
+  align-items: center;
+}
+
+.header__language {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.header__chevron-down {
+  color: aliceblue;
+}
+
+.header__cart {
+  width: 2.5rem;
+  margin-left: 6rem;
 }
